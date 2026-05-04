@@ -1,0 +1,5 @@
+{
+  "name": "Example evidence upload",
+  "description": "Small sample payload for local x402 IPFS upload testing.",
+  "timestamp": "2026-05-04T00:00:00.000Z"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "x402-ipfs-upload-gateway",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "x402 v2 paid IPFS upload gateway for Base USDC.",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "start": "node dist/src/index.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test \"tests/**/*.test.ts\"",
+    "test:watch": "node --import tsx --test --watch \"tests/**/*.test.ts\"",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@coinbase/x402": "^2.1.0",
+    "@x402/core": "^2.11.0",
+    "@x402/evm": "^2.11.0",
+    "@x402/express": "^2.11.0",
+    "busboy": "^1.6.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "pino": "^9.7.0",
+    "pino-http": "^10.5.0",
+    "undici": "^7.11.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.31.0",
+    "@types/busboy": "^1.5.4",
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.16.5",
+    "@types/supertest": "^6.0.3",
+    "eslint": "^9.31.0",
+    "supertest": "^7.1.3",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.38.0"
+  },
+  "overrides": {
+    "axios": "^1.15.2"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
